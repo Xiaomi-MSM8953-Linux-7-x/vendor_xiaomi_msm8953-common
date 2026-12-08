@@ -62,7 +62,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/msm8953-common/proprietary/vendor/etc/init/netmgrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netmgrd.rc \
     vendor/xiaomi/msm8953-common/proprietary/vendor/etc/init/port-bridge.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/port-bridge.rc \
     vendor/xiaomi/msm8953-common/proprietary/vendor/etc/init/qcrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qcrild.rc \
-    vendor/xiaomi/msm8953-common/proprietary/vendor/etc/init/vendor.display.color@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.display.color@1.0-service.rc \
     vendor/xiaomi/msm8953-common/proprietary/vendor/etc/init/vendor.qti.hardware.alarm@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.alarm@1.0-service.rc \
     vendor/xiaomi/msm8953-common/proprietary/vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc \
     vendor/xiaomi/msm8953-common/proprietary/vendor/etc/msm_irqbalance.conf:$(TARGET_COPY_OUT_VENDOR)/etc/msm_irqbalance.conf \
@@ -102,16 +101,12 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/msm8953-common/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
-    libC2D2 \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
     libadiertac \
-    libadreno_utils \
     libadsprpc \
     libaudcal \
-    libc2d30-a3xx \
-    libc2d30_bltlib \
     libdiag \
     libfastcvadsp_stub \
     libfastcvopt \
@@ -119,14 +114,12 @@ PRODUCT_PACKAGES += \
     libgcs-ipc \
     libgcs-osal \
     libgcs \
-    libgsl \
     liblistensoundmodel2 \
     libqmi_cci \
     libqmi_common_so \
     libqmi_encdec \
     libqtigef \
     libsensor1 \
-    libthermalclient \
     vendor.qti.hardware.dsp@1.0 \
     libadm \
     libadpcmdec \
@@ -143,20 +136,12 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.uceservice@2.1 \
     com.qualcomm.qti.uceservice@2.2 \
     com.qualcomm.qti.uceservice@2.3 \
-    eglSubDriverAndroid \
-    libEGL_adreno \
-    libGLESv1_CM_adreno \
-    libGLESv2_adreno \
-    libq3dtools_adreno \
-    libq3dtools_esx \
     android.hardware.bluetooth@1.0-impl-qti \
     vendor.qti.gnss@3.0-impl \
     vendor.qti.hardware.alarm@1.0-impl \
     vendor.qti.hardware.bluetooth_sar@1.1-impl \
     vendor.qti.hardware.btconfigstore@1.0-impl \
     vendor.qti.hardware.btconfigstore@2.0-impl \
-    vulkan.adreno \
-    vulkan.pastel \
     lib-imsSDP \
     lib-imscmservice \
     lib-imsdpl \
@@ -171,10 +156,8 @@ PRODUCT_PACKAGES += \
     lib-rtpsl \
     lib-siputility \
     lib-uceservice \
-    libCB \
     libGPreqcancel \
     libGPreqcancel_svc \
-    libOpenCL \
     libQSEEComAPI \
     libStDrvInt \
     libadsp_default_listener \
@@ -190,21 +173,16 @@ PRODUCT_PACKAGES += \
     libcneqmiutils \
     libconfigdb \
     libdataitems \
-    libdisp-aba \
     libdpmqmihal \
     libdrmfs \
     libdrmtime \
     libdsi_netctrl \
     libdsutils \
     libgdtap \
-    libgpustats \
-    libhdr_tm \
     libidl \
     libizat_client_api \
     libizat_core \
     liblbs_core \
-    libllvm-glnext \
-    libllvm-qcom \
     libloc_api_v02 \
     liblocationservice \
     liblocationservice_glue \
@@ -214,7 +192,6 @@ PRODUCT_PACKAGES += \
     libmdmdetect \
     libmdsprpc \
     libminksocket \
-    libmm-hdcpmgr \
     libnetmgr \
     libnetmgr_common \
     libnetmgr_nr_fusion \
@@ -224,7 +201,6 @@ PRODUCT_PACKAGES += \
     libpdmapper \
     libpdnotifier \
     libperipheral_client \
-    libpvr \
     libqcci_legacy \
     libqcmaputils \
     libqcrilFramework \
@@ -249,11 +225,6 @@ PRODUCT_PACKAGES += \
     libril-qcril-hook-oem \
     librilqmiservices \
     librpmb \
-    libscalar \
-    libsdm-color \
-    libsdm-diag \
-    libsdm-disp-vndapis \
-    libsdmextension \
     libsdsprpc \
     libsecureui \
     libsecureui_svcsock \
@@ -263,10 +234,7 @@ PRODUCT_PACKAGES += \
     libsoc_helper \
     libssd \
     libsystem_health_mon \
-    libthermalfeature \
-    libthermalioctl \
     libtime_genoff \
-    libtinyxml2_1 \
     libwms \
     libwqe \
     libwvhidl \
@@ -277,10 +245,6 @@ PRODUCT_PACKAGES += \
     qtibus \
     qtimutex \
     sensors.ssc \
-    vendor.display.color@1.0 \
-    vendor.display.color@1.1 \
-    vendor.display.color@1.2 \
-    vendor.display.postproc@1.0 \
     vendor.qti.data.factory@2.0 \
     vendor.qti.data.factory@2.1 \
     vendor.qti.data.factory@2.2 \
@@ -309,7 +273,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.qmi@1.0 \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.mwqemadapter@1.0 \
-    vendor.qti.hardware.qdutils_disp@1.0 \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
     vendor.qti.hardware.radio.ims@1.1 \
@@ -403,7 +366,6 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.0-service-qti \
     android.hardware.drm@1.2-service.widevine \
     qcrild \
-    vendor.display.color@1.0-service \
     vendor.qti.hardware.alarm@1.0-service \
     vendor.qti.hardware.tui_comm@1.0-service-qti \
     ims_rtp_daemon \
@@ -413,7 +375,6 @@ PRODUCT_PACKAGES += \
     irsc_util \
     loc_launcher \
     lowi-server \
-    mm-pp-dpps \
     msm_irqbalance \
     netmgrd \
     pm-proxy \
@@ -429,12 +390,9 @@ PRODUCT_PACKAGES += \
     sensors.qti \
     slim_daemon \
     tftp_server \
-    thermal-engine \
     xtra-daemon \
     dpmd
 
 PRODUCT_PACKAGES += \
     system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
-    system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
-    vendor_lib64_libEGL_adreno_so \
-    vendor_lib64_libq3dtools_adreno_so
+    system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so
