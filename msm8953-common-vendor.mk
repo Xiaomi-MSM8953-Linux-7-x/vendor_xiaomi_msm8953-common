@@ -214,7 +214,6 @@ PRODUCT_PACKAGES += \
     libqmi_csi \
     libqmi_legacy \
     libqmiservices \
-    libqrtr \
     libqsocket \
     librcc \
     libril-qc-hal-qmi \
@@ -381,15 +380,10 @@ PRODUCT_PACKAGES += \
     pm-service \
     port-bridge \
     power_off_alarm \
-    qrtr-cfg \
-    qrtr-lookup \
-    qrtr-ns \
     qseecomd \
     qti \
-    rmt_storage \
     sensors.qti \
     slim_daemon \
-    tftp_server \
     xtra-daemon \
     dpmd
 
