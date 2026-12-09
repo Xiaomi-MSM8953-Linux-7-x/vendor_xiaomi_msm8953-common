@@ -8148,6 +8148,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/netmgrd",
             ],
             shared_libs: [
+                "libshim_netmgrd",
                 "libdsutils",
                 "libconfigdb",
                 "libdiag",
